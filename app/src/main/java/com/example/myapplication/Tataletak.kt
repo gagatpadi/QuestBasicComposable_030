@@ -80,3 +80,10 @@ fun LatihanLetakColumnRow(modifier: Modifier) {
         }
     }
 }
+
+@Composable
+fun LatihanLetakRowColumn(modifier: Modifier) {
+    Row(
+        modifier = modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.SpaceEvenly
+    ) {
